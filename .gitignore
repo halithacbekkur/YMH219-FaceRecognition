@@ -1,0 +1,25 @@
+## Derleme çıktıları
+bin/
+obj/
+
+## IDE / Editör
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## NuGet
+*.nupkg
+**/packages/*
+*.nuget.props
+
+## Geçici dosyalar
+*.tmp
+*.bak
+*.swp
+~$*
+
+## Model dosyaları (çalışma zamanında oluşur)
+yuz_modeli/
